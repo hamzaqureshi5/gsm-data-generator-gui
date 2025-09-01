@@ -17,15 +17,24 @@
    </size>
   </property>
   <property name="windowTitle">
-   <string>Secure Tech Cards (Pvt) Ltd </string>
+   <string>Data Genaration </string>
   </property>
   <property name="windowIcon">
-   <iconset>
-    <normaloff>//stcards-dc/STCards_Software_Team/resources/stc_png.png</normaloff>//stcards-dc/STCards_Software_Team/resources/stc_png.png</iconset>
+   <iconset resource="../../resources/resources.qrc">
+    <normaloff>:/icons/icon_without_text.png</normaloff>:/icons/icon_without_text.png</iconset>
   </property>
   <property name="styleSheet">
-   <string notr="true">background-color:rgba(32,33,36,255);
-color:white;</string>
+   <string notr="true">
+background-color:rgba(32,33,36,255);
+color:white;
+
+</string>
+  </property>
+  <property name="iconSize">
+   <size>
+    <width>30</width>
+    <height>30</height>
+   </size>
   </property>
   <property name="toolButtonStyle">
    <enum>Qt::ToolButtonIconOnly</enum>
@@ -565,6 +574,7 @@ background-color:rgba(32,33,36,255);
                              <font>
                               <family>Segoe UI</family>
                               <pointsize>9</pointsize>
+                              <weight>75</weight>
                               <italic>false</italic>
                               <bold>true</bold>
                              </font>
@@ -1109,6 +1119,7 @@ background-color:rgba(32,33,36,255);
                              <font>
                               <family>Segoe UI</family>
                               <pointsize>9</pointsize>
+                              <weight>75</weight>
                               <italic>false</italic>
                               <bold>true</bold>
                              </font>
@@ -1253,6 +1264,7 @@ background-color:rgba(32,33,36,255);
                              <font>
                               <family>Segoe UI</family>
                               <pointsize>9</pointsize>
+                              <weight>75</weight>
                               <italic>false</italic>
                               <bold>true</bold>
                              </font>
@@ -1417,6 +1429,7 @@ border:2px solid black;
                              <font>
                               <family>Segoe UI</family>
                               <pointsize>9</pointsize>
+                              <weight>75</weight>
                               <italic>false</italic>
                               <bold>true</bold>
                              </font>
@@ -1490,6 +1503,7 @@ background-color:rgba(32,33,36,255);
                              <font>
                               <family>Segoe UI</family>
                               <pointsize>9</pointsize>
+                              <weight>75</weight>
                               <italic>false</italic>
                               <bold>true</bold>
                              </font>
@@ -2260,6 +2274,7 @@ border:2px solid black;
                        <font>
                         <family>Segoe UI</family>
                         <pointsize>9</pointsize>
+                        <weight>75</weight>
                         <italic>false</italic>
                         <bold>true</bold>
                        </font>
@@ -2297,6 +2312,7 @@ background-color:rgba(32,33,36,255);
                        <font>
                         <family>Segoe UI</family>
                         <pointsize>9</pointsize>
+                        <weight>75</weight>
                         <italic>false</italic>
                         <bold>true</bold>
                        </font>
@@ -2637,7 +2653,7 @@ QHeaderView::section:horizontal
                          <property name="styleSheet">
                           <string notr="true">#dn_button{background-color: rgba(63,64,66,255);
 border:2px solid black;
-	image: url(resources/style/icons/downw.ico);
+
 padding:2px;
 color: rgb(0, 0, 0);}
 #dn_button:hover{
@@ -2647,6 +2663,10 @@ background-color:rgba(32,33,36,255);
                          </property>
                          <property name="text">
                           <string/>
+                         </property>
+                         <property name="icon">
+                          <iconset resource="../../resources/resources.qrc">
+                           <normaloff>:/icons/downw.ico</normaloff>:/icons/downw.ico</iconset>
                          </property>
                          <property name="iconSize">
                           <size>
@@ -2685,7 +2705,7 @@ background-color:rgba(32,33,36,255);
                          <property name="styleSheet">
                           <string notr="true">#up_button{background-color: rgba(63,64,66,255);
 border:2px solid black;
-	image: url(resources/style/icons/upw.ico);
+	
 padding:2px;
 color: rgb(0, 0, 0);}
 #up_button:hover{
@@ -2695,6 +2715,10 @@ background-color:rgba(32,33,36,255);
                          </property>
                          <property name="text">
                           <string/>
+                         </property>
+                         <property name="icon">
+                          <iconset resource="../../resources/resources.qrc">
+                           <normaloff>:/icons/upw.ico</normaloff>:/icons/upw.ico</iconset>
                          </property>
                          <property name="iconSize">
                           <size>
@@ -2718,7 +2742,7 @@ background-color:rgba(32,33,36,255);
                          <property name="styleSheet">
                           <string notr="true">#g_save{background-color: rgba(63,64,66,255);
 border:2px solid black;
-	image: url(resources/style/icons/savew.ico);
+
 padding:2px;
 color: rgb(0, 0, 0);}
 #g_save:hover{
@@ -2728,6 +2752,10 @@ background-color:rgba(32,33,36,255);
                          </property>
                          <property name="text">
                           <string/>
+                         </property>
+                         <property name="icon">
+                          <iconset resource="../../resources/resources.qrc">
+                           <normaloff>:/icons/savew.ico</normaloff>:/icons/savew.ico</iconset>
                          </property>
                          <property name="iconSize">
                           <size>
@@ -2751,7 +2779,6 @@ background-color:rgba(32,33,36,255);
                          <property name="styleSheet">
                           <string notr="true">#g_default{background-color: rgba(63,64,66,255);
 border:2px solid black;
-	image: url(resources/style/icons/loadw.ico);
 padding:2px;
 color: rgb(0, 0, 0);}
 #g_default:hover{
@@ -2762,10 +2789,14 @@ background-color:rgba(32,33,36,255);
                          <property name="text">
                           <string/>
                          </property>
+                         <property name="icon">
+                          <iconset resource="../../resources/resources.qrc">
+                           <normaloff>:/icons/loadw.ico</normaloff>:/icons/loadw.ico</iconset>
+                         </property>
                          <property name="iconSize">
                           <size>
-                           <width>20</width>
-                           <height>20</height>
+                           <width>22</width>
+                           <height>22</height>
                           </size>
                          </property>
                         </widget>
@@ -2784,7 +2815,7 @@ background-color:rgba(32,33,36,255);
                          <property name="styleSheet">
                           <string notr="true">#del_text{background-color: rgba(63,64,66,255);
 border:2px solid black;
-	image: url(resources/style/icons/minusw.ico);
+
 padding:2px;
 color: rgb(0, 0, 0);}
 #del_text:hover{
@@ -2795,10 +2826,14 @@ background-color:rgba(32,33,36,255);
                          <property name="text">
                           <string/>
                          </property>
+                         <property name="icon">
+                          <iconset resource="../../resources/resources.qrc">
+                           <normaloff>:/icons/minusw.ico</normaloff>:/icons/minusw.ico</iconset>
+                         </property>
                          <property name="iconSize">
                           <size>
-                           <width>20</width>
-                           <height>20</height>
+                           <width>22</width>
+                           <height>22</height>
                           </size>
                          </property>
                         </widget>
@@ -2817,7 +2852,7 @@ background-color:rgba(32,33,36,255);
                          <property name="styleSheet">
                           <string notr="true">#add_text{background-color: rgba(63,64,66,255);
 border:2px solid black;
-	image: url(resources/style/icons/addw.ico);
+
 padding:2px;
 color: rgb(0, 0, 0);}
 #add_text:hover{
@@ -2828,10 +2863,14 @@ background-color:rgba(32,33,36,255);
                          <property name="text">
                           <string/>
                          </property>
+                         <property name="icon">
+                          <iconset resource="../../resources/resources.qrc">
+                           <normaloff>:/icons/addw.ico</normaloff>:/icons/addw.ico</iconset>
+                         </property>
                          <property name="iconSize">
                           <size>
-                           <width>20</width>
-                           <height>20</height>
+                           <width>22</width>
+                           <height>22</height>
                           </size>
                          </property>
                         </widget>
@@ -2847,6 +2886,7 @@ background-color:rgba(32,33,36,255);
                          <property name="font">
                           <font>
                            <family>Segoe UI</family>
+                           <weight>75</weight>
                            <bold>true</bold>
                           </font>
                          </property>
@@ -3248,7 +3288,7 @@ QHeaderView::section:horizontal
                          <property name="styleSheet">
                           <string notr="true">#e_up_button{background-color: rgba(63,64,66,255);
 border:2px solid black;
-	image: url(resources/style/icons/upw.ico);
+	
 padding:2px;
 color: rgb(0, 0, 0);}
 #e_up_button:hover{
@@ -3259,6 +3299,10 @@ background-color:rgba(32,33,36,255);
                          </property>
                          <property name="text">
                           <string/>
+                         </property>
+                         <property name="icon">
+                          <iconset resource="../../resources/resources.qrc">
+                           <normaloff>:/icons/upw.ico</normaloff>:/icons/upw.ico</iconset>
                          </property>
                          <property name="iconSize">
                           <size>
@@ -3282,7 +3326,7 @@ background-color:rgba(32,33,36,255);
                          <property name="styleSheet">
                           <string notr="true">#e_dn_button{background-color: rgba(63,64,66,255);
 border:2px solid black;
-	image: url(resources/style/icons/downw.ico);
+
 padding:2px;
 color: rgb(0, 0, 0);}
 #e_dn_button:hover{
@@ -3292,6 +3336,10 @@ background-color:rgba(32,33,36,255);
                          </property>
                          <property name="text">
                           <string/>
+                         </property>
+                         <property name="icon">
+                          <iconset resource="../../resources/resources.qrc">
+                           <normaloff>:/icons/downw.ico</normaloff>:/icons/downw.ico</iconset>
                          </property>
                          <property name="iconSize">
                           <size>
@@ -3315,7 +3363,7 @@ background-color:rgba(32,33,36,255);
                          <property name="styleSheet">
                           <string notr="true">#e_save{background-color: rgba(63,64,66,255);
 border:2px solid black;
-	image: url(resources/style/icons/savew.ico);
+	
 padding:2px;
 color: rgb(0, 0, 0);}
 #e_save:hover{
@@ -3325,6 +3373,10 @@ background-color:rgba(32,33,36,255);
                          </property>
                          <property name="text">
                           <string/>
+                         </property>
+                         <property name="icon">
+                          <iconset resource="../../resources/resources.qrc">
+                           <normaloff>:/icons/savew.ico</normaloff>:/icons/savew.ico</iconset>
                          </property>
                          <property name="iconSize">
                           <size>
@@ -3348,7 +3400,6 @@ background-color:rgba(32,33,36,255);
                          <property name="styleSheet">
                           <string notr="true">#e_default{background-color: rgba(63,64,66,255);
 border:2px solid black;
-		image: url(resources/style/icons/loadw.ico);
 padding:2px;
 color: rgb(0, 0, 0);}
 #e_default:hover{
@@ -3359,10 +3410,14 @@ background-color:rgba(32,33,36,255);
                          <property name="text">
                           <string/>
                          </property>
+                         <property name="icon">
+                          <iconset resource="../../resources/resources.qrc">
+                           <normaloff>:/icons/loadw.ico</normaloff>:/icons/loadw.ico</iconset>
+                         </property>
                          <property name="iconSize">
                           <size>
-                           <width>20</width>
-                           <height>20</height>
+                           <width>22</width>
+                           <height>22</height>
                           </size>
                          </property>
                         </widget>
@@ -3381,22 +3436,26 @@ background-color:rgba(32,33,36,255);
                          <property name="styleSheet">
                           <string notr="true">#e_del_text{background-color: rgba(63,64,66,255);
 border:2px solid black;
-	image: url(resources/style/icons/minusw.ico);
+
 padding:2px;
 color: rgb(0, 0, 0);}
 #e_del_text:hover{
 
-background-color:rgba(32,33,36,255);
+background-color:#727272;
 
 }</string>
                          </property>
                          <property name="text">
                           <string/>
                          </property>
+                         <property name="icon">
+                          <iconset resource="../../resources/resources.qrc">
+                           <normaloff>:/icons/minusw.ico</normaloff>:/icons/minusw.ico</iconset>
+                         </property>
                          <property name="iconSize">
                           <size>
-                           <width>20</width>
-                           <height>20</height>
+                           <width>22</width>
+                           <height>22</height>
                           </size>
                          </property>
                         </widget>
@@ -3415,21 +3474,25 @@ background-color:rgba(32,33,36,255);
                          <property name="styleSheet">
                           <string notr="true">#e_add_text{background-color: rgba(63,64,66,255);
 border:2px solid black;
-	image: url(resources/style/icons/addw.ico);
+	
 padding:2px;
 color: rgb(0, 0, 0);}
 #e_add_text:hover{
 	
-background-color:rgba(32,33,36,255);
+background-color:#727272;
 }</string>
                          </property>
                          <property name="text">
                           <string/>
                          </property>
+                         <property name="icon">
+                          <iconset resource="../../resources/resources.qrc">
+                           <normaloff>:/icons/addw.ico</normaloff>:/icons/addw.ico</iconset>
+                         </property>
                          <property name="iconSize">
                           <size>
-                           <width>20</width>
-                           <height>20</height>
+                           <width>22</width>
+                           <height>22</height>
                           </size>
                          </property>
                         </widget>
@@ -3604,6 +3667,7 @@ QListView::item:hover{
                     <font>
                      <family>Segoe UI</family>
                      <pointsize>9</pointsize>
+                     <weight>68</weight>
                      <italic>false</italic>
                      <bold>true</bold>
                     </font>
@@ -4218,6 +4282,7 @@ border:2px solid black;
                              <font>
                               <family>Segoe UI</family>
                               <pointsize>9</pointsize>
+                              <weight>75</weight>
                               <italic>false</italic>
                               <bold>true</bold>
                              </font>
@@ -4255,6 +4320,7 @@ background-color:rgba(32,33,36,255);
                              <font>
                               <family>Segoe UI</family>
                               <pointsize>9</pointsize>
+                              <weight>75</weight>
                               <italic>false</italic>
                               <bold>true</bold>
                              </font>
@@ -4828,6 +4894,7 @@ background-color:rgba(32,33,36,255);
                          <property name="font">
                           <font>
                            <family>Segoe UI</family>
+                           <weight>75</weight>
                            <bold>true</bold>
                           </font>
                          </property>
@@ -5428,7 +5495,6 @@ background-color:rgba(32,33,36,255);
   <tabstop>de_generate_button</tabstop>
  </tabstops>
  <resources>
-  <include location="../../resources/icons.qrc"/>
   <include location="../../resources/resources.qrc"/>
  </resources>
  <connections/>
